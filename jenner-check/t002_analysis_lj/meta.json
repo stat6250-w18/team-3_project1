@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_analysis_lj",
+  "source_file": "STAT6250-01_w18-team-3_project1_data_analysis_by_LJ.sas",
+  "source_blob_sha": "0f411fb311619995e763eed009761bb0bbaf4bbc",
+  "source_commit": "100e7250c09facd6c54f2f4e12c735d0482e9787",
+  "notes": "LJ's three research-question sections: top-5 winning teams (PROC PRINT of sort_winner), home-win frequency (PROC FREQ on question2.home_win), and top-5 winning-rate teams (PROC PRINT of question3_1), titles/footnotes included. The original %include of the data-prep file is replaced by inlining that file's mock-data-substituted logic (same substitution as t001_data_prep); LJ's own analysis code is unmodified."
+}

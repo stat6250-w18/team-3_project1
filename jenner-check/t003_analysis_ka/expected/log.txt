@@ -1,0 +1,186 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA matches_raw
+
+NOTE: Processing inline DATALINES (20 lines)
+
+NOTE: Read 20 rows from DATALINES.
+NOTE: Wrote matches_raw (20 rows, 26 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=matches_raw
+
+NOTE: Read 20 rows from matches_raw.
+NOTE: Wrote _null_ (20 rows, 26 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA matches_analytic_file
+
+
+NOTE: Read 20 rows from matches_raw.
+NOTE: Wrote matches_analytic_file (20 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=matches_analytic_file
+
+NOTE: PROC PRINT completed: 5 observations printed, 5 variables
+NOTE: PROC FREQ
+NOTE: Output dataset sort_winner has 12 observations and 3 variables.
+NOTE: PROC FREQ statement used.
+NOTE: PROC SORT data=sort_winner
+
+NOTE: Read 12 rows from sort_winner.
+NOTE: Wrote sort_winner (12 rows, 3 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC FREQ
+NOTE: Output dataset sort_home has 14 observations and 3 variables.
+NOTE: PROC FREQ statement used.
+NOTE: PROC SORT data=sort_home
+
+NOTE: Read 14 rows from sort_home.
+NOTE: Wrote sort_home (14 rows, 3 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC FREQ
+NOTE: Output dataset sort_away has 16 observations and 3 variables.
+NOTE: PROC FREQ statement used.
+NOTE: PROC SORT data=sort_away
+
+NOTE: Read 16 rows from sort_away.
+NOTE: Wrote sort_away (16 rows, 3 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA matches_raw_q2
+
+
+NOTE: Read 20 rows from matches_raw.
+NOTE: Wrote matches_raw_q2 (20 rows, 28 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA new_sort_home
+
+
+NOTE: Read 14 rows from sort_home.
+NOTE: Wrote new_sort_home (14 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA new_sort_away
+
+
+NOTE: Read 16 rows from sort_away.
+NOTE: Wrote new_sort_away (16 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA new_sort_winner
+
+
+NOTE: Read 12 rows from sort_winner.
+NOTE: Wrote new_sort_winner (12 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: Table total_match created.
+NOTE: PROC SQL statement used.
+NOTE: DATA home_away
+
+
+NOTE: Read 14 rows from total_match.
+NOTE: Wrote home_away (14 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=home_away
+
+NOTE: Read 14 rows from home_away.
+NOTE: Wrote home_away (14 rows, 5 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC SQL 
+
+NOTE: Table match_info created.
+NOTE: PROC SQL statement used.
+NOTE: DATA question3
+
+
+NOTE: Read 12 rows from match_info.
+NOTE: Wrote question3 (12 rows, 9 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=question3
+
+NOTE: Read 12 rows from question3.
+NOTE: Wrote question3 (12 rows, 9 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA question3_1
+
+
+NOTE: Read 12 rows from question3.
+NOTE: Wrote question3_1 (12 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA question2
+
+
+NOTE: Read 20 rows from matches_analytic_file.
+NOTE: Wrote question2 (20 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC MEANS
+NOTE: Output dataset matches_analytic_file_temp has 13 observations and 5 variables.
+NOTE: PROC MEANS statement used.
+NOTE: PROC SORT data=matches_analytic_file_temp
+
+NOTE: Read 13 rows from matches_analytic_file_temp.
+NOTE: Wrote matches_analytic_file_temp (13 rows, 5 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC PRINT data=sort_winner
+
+NOTE: PROC PRINT completed: 12 observations printed, 3 variables
+NOTE: PROC PRINT data=question3_1
+
+NOTE: PROC PRINT completed: 12 observations printed, 3 variables
+NOTE: Option TITLE changed to Research Question: Which teams have scored highest? ?.
+NOTE: Option TITLE2 changed to Rationale: This would help determine the ranking of teams in terms of strike rate in matches .
+NOTE: Option FOOTNOTE1 changed to Based on the output, most of the teams scoring such high runs have lost a very few wickets in the whole innings..
+NOTE: Option FOOTNOTE2 changed to Moreover, it is observed that they have played all the overs with none left to spare..
+NOTE: Option FOOTNOTE3 changed to In general, the margin of difference in the win is very large..
+NOTE: PROC SORT data=matches_raw
+
+NOTE: Read 20 rows from matches_raw.
+NOTE: Wrote matches_raw_i1_sorted (20 rows, 26 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC SORT data=matches_raw
+
+NOTE: Read 20 rows from matches_raw.
+NOTE: Wrote matches_raw_i2_sorted (20 rows, 26 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC PRINT data=matches_raw_i1_sorted
+
+NOTE: PROC PRINT completed: 10 observations printed, 4 variables
+NOTE: PROC PRINT data=matches_raw_i2_sorted
+
+NOTE: PROC PRINT completed: 10 observations printed, 4 variables
+NOTE: Option TITLE changed to Research Question: What are win/lose statistics for teams batting in 1st and 2nd innings? .
+NOTE: Option TITLE2 changed to Rationale: This can help decide the win/loss rate of a team and decide their rankings..
+NOTE: Option FOOTNOTE1 changed to Based on the calculations, the team can decide whether to bowl/bat first depending on their track record and increase their chances of winning..
+NOTE: Option FOOTNOTE2 changed to The team can devise a strategy to defeat the opponent based on the choice of play..
+NOTE: Option FOOTNOTE3 changed to In addition, more analysis is needed into the players and their play statistics..
+NOTE: PROC SQL 
+
+NOTE: PROC SQL statement used.
+NOTE: PROC SQL 
+
+NOTE: PROC SQL statement used.
+NOTE: Option TITLE changed to Research Question: How many matches were improvised by D/L method?.
+NOTE: Option TITLE2 changed to Rationale: Use optimal venues and dates to fix matches so as to avoid sudden changes in weather resulting in implementation of D/L method .
+NOTE: Option FOOTNOTE1 changed to Based on the data,the team can change its strategy to meet the new target(runs and overs considered) by changing its lineup..
+NOTE: Option FOOTNOTE2 changed to However, this analysis does not yield complete inference of conditions on application of D/L method. .
+NOTE: Option FOOTNOTE3 changed to In addition, more analysis is needed into the players and their play statistics..
+NOTE: PROC SQL 
+
+NOTE: PROC SQL statement used.

@@ -1,0 +1,88 @@
+
+  Obs            home              away          winner  win_by_runs          innings1
+-----  --------------  ----------------  --------------  -----------  ----------------
+    1  Durham          Nottinghamshire   Durham                    0  Nottinghamshire
+    2  Hampshire       Sussex            Hampshire                 5  Hampshire
+    3  Somerset        Warwickshire      Warwickshire             19  Warwickshire
+    4  Surrey          Middlesex         Surrey                    0  Middlesex
+    5  Worcestershire  Northamptonshire  Worcestershire            0  Northamptonshire
+
+... 15 more observations (showing 5 of 20)
+
+  Obs           winner  COUNT   PERCENT
+-----  ---------------  -----  --------
+    1  Durham               4   20.0000
+    2  Surrey               3   15.0000
+    3  Gloucestershire      2   10.0000
+    4  Kent                 2   10.0000
+    5  Somerset             2   10.0000
+    6  Essex                1    5.0000
+    7  Hampshire            1    5.0000
+    8  Lancashire           1    5.0000
+    9  Middlesex            1    5.0000
+   10  Warwickshire         1    5.0000
+   11  Worcestershire       1    5.0000
+   12  Yorkshire            1    5.0000
+
+  Obs             team   percent  winning_rate
+-----  ---------------  --------  ------------
+    1  Durham            20.0000             1
+    2  Gloucestershire   10.0000             1
+    3  Kent              10.0000             1
+    4  Surrey            15.0000          0.75
+    5  Somerset          10.0000  0.6666666667
+    6  Essex              5.0000           0.5
+    7  Lancashire         5.0000           0.5
+    8  Warwickshire       5.0000           0.5
+    9  Yorkshire          5.0000           0.5
+   10  Middlesex          5.0000  0.3333333333
+   11  Worcestershire     5.0000  0.3333333333
+   12  Hampshire          5.0000          0.25
+
+                             Research Question: Which 3 teams have the most winning games?
+                                  Rationale: Find out the teams good at winning games.
+
+
+         winner  COUNT   PERCENT
+---------------  -----  --------
+Durham               4   20.0000
+Surrey               3   15.0000
+Gloucestershire      2   10.0000
+Kent                 2   10.0000
+Somerset             2   10.0000
+
+... 7 more observations (showing 5 of 12)
+
+
+Based on the above output, Chennai Super Ki, Mumbai Indians, Lancashire are the top 3 teams at winning games
+However when we look at the first two records, we can see there are abandoned matches and missing data which can cause some potential problems for further study.
+Before we do more advanced data analysis, we need to tackle the issues first by clearning the data, such as inspecting if there is any anomaly in the data
+                           Research Question: What is the winning odds of home against away?
+                                   Rationale: Does home team have better performance?
+
+                                                   The FREQ Procedure
+
+home_win    Frequency
+----------------------
+N                   5
+Y                  15
+
+Based on the result, home teams are not at advantage winning against guest teams since they had fewer winning games
+                     Research Question: Research Question: Which team has the highest winning rate?
+                         Rationale: Find out which team has the highest probability of winning.
+
+
+           team   percent  winning_rate
+---------------  --------  ------------
+Durham            20.0000             1
+Gloucestershire   10.0000             1
+Kent              10.0000             1
+Surrey            15.0000          0.75
+Somerset          10.0000  0.6666666667
+
+... 7 more observations (showing 5 of 12)
+
+
+Based on the result, Peshawar Region has the highest winning rate.
+Winning rate equal to the number of won matches / total number of matches.
+Karachi Region Blues will have the second highest winning rate place, and Sialkot Stallions will be the third, and so on. The underlying problem is some of the high winning rate team only attended a few games, we might need do some deeper research for that.

@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_analysis_ka",
+  "source_file": "STAT6250-01_w18-team-3_project1_data_analysis_by_KA.sas",
+  "source_blob_sha": "e7ead4f843e886267c63de6d1ac4679da98a61f5",
+  "source_commit": "100e7250c09facd6c54f2f4e12c735d0482e9787",
+  "notes": "KA's three research-question sections: top-10 highest 1st/2nd-innings scores (PROC SORT + PROC PRINT), 1st/2nd-innings win counts (PROC SQL select count(...) on matches_raw_q2), and matches decided by the D/L method (PROC SQL group by D_L_method). The original %include of the data-prep file is replaced by inlining that file's mock-data-substituted logic (same substitution as t001_data_prep); KA's own analysis code is unmodified."
+}

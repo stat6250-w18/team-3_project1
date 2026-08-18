@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_data_prep",
+  "source_file": "STAT6250-01_w18-team-3_project1_data_preparation.sas",
+  "source_blob_sha": "ba9384c2b20a385754ff718b74f05480bb8cd065",
+  "source_commit": "100e7250c09facd6c54f2f4e12c735d0482e9787",
+  "notes": "Builds the team's full analytic pipeline (dedup check, matches_analytic_file, PROC FREQ winner/home/away counts, PROC SQL joins into total_match/match_info, winning_rate calc, PROC MEANS by winner). The %loadDataIfNotAlreadyAvailable macro (PROC HTTP GET of the repo's T20 Matches.xlsx + PROC IMPORT) is replaced with an inline DATALINES matches_raw carrying the same 26-column schema (match_id..target) and realistic team/score values sampled from the shape of the real Kaggle T20 dataset; every downstream PROC and DATA step is unmodified from the original file."
+}
