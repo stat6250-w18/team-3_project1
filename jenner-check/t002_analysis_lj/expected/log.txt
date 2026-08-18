@@ -1,0 +1,167 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA matches_raw
+
+NOTE: Processing inline DATALINES (20 lines)
+
+NOTE: Read 20 rows from DATALINES.
+NOTE: Wrote matches_raw (20 rows, 26 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=matches_raw
+
+NOTE: Read 20 rows from matches_raw.
+NOTE: Wrote _null_ (20 rows, 26 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA matches_analytic_file
+
+
+NOTE: Read 20 rows from matches_raw.
+NOTE: Wrote matches_analytic_file (20 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=matches_analytic_file
+
+NOTE: PROC PRINT completed: 5 observations printed, 5 variables
+NOTE: PROC FREQ
+NOTE: Output dataset sort_winner has 12 observations and 3 variables.
+NOTE: PROC FREQ statement used.
+NOTE: PROC SORT data=sort_winner
+
+NOTE: Read 12 rows from sort_winner.
+NOTE: Wrote sort_winner (12 rows, 3 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC FREQ
+NOTE: Output dataset sort_home has 14 observations and 3 variables.
+NOTE: PROC FREQ statement used.
+NOTE: PROC SORT data=sort_home
+
+NOTE: Read 14 rows from sort_home.
+NOTE: Wrote sort_home (14 rows, 3 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC FREQ
+NOTE: Output dataset sort_away has 16 observations and 3 variables.
+NOTE: PROC FREQ statement used.
+NOTE: PROC SORT data=sort_away
+
+NOTE: Read 16 rows from sort_away.
+NOTE: Wrote sort_away (16 rows, 3 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA matches_raw_q2
+
+
+NOTE: Read 20 rows from matches_raw.
+NOTE: Wrote matches_raw_q2 (20 rows, 28 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA new_sort_home
+
+
+NOTE: Read 14 rows from sort_home.
+NOTE: Wrote new_sort_home (14 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA new_sort_away
+
+
+NOTE: Read 16 rows from sort_away.
+NOTE: Wrote new_sort_away (16 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA new_sort_winner
+
+
+NOTE: Read 12 rows from sort_winner.
+NOTE: Wrote new_sort_winner (12 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: Table total_match created.
+NOTE: PROC SQL statement used.
+NOTE: DATA home_away
+
+
+NOTE: Read 14 rows from total_match.
+NOTE: Wrote home_away (14 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=home_away
+
+NOTE: Read 14 rows from home_away.
+NOTE: Wrote home_away (14 rows, 5 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC SQL 
+
+NOTE: Table match_info created.
+NOTE: PROC SQL statement used.
+NOTE: DATA question3
+
+
+NOTE: Read 12 rows from match_info.
+NOTE: Wrote question3 (12 rows, 9 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=question3
+
+NOTE: Read 12 rows from question3.
+NOTE: Wrote question3 (12 rows, 9 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA question3_1
+
+
+NOTE: Read 12 rows from question3.
+NOTE: Wrote question3_1 (12 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA question2
+
+
+NOTE: Read 20 rows from matches_analytic_file.
+NOTE: Wrote question2 (20 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC MEANS
+NOTE: Output dataset matches_analytic_file_temp has 13 observations and 5 variables.
+NOTE: PROC MEANS statement used.
+NOTE: PROC SORT data=matches_analytic_file_temp
+
+NOTE: Read 13 rows from matches_analytic_file_temp.
+NOTE: Wrote matches_analytic_file_temp (13 rows, 5 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC PRINT data=sort_winner
+
+NOTE: PROC PRINT completed: 12 observations printed, 3 variables
+NOTE: PROC PRINT data=question3_1
+
+NOTE: PROC PRINT completed: 12 observations printed, 3 variables
+NOTE: Option TITLE changed to Research Question: Which 3 teams have the most winning games?.
+NOTE: Option TITLE2 changed to Rationale: Find out the teams good at winning games..
+NOTE: Option FOOTNOTE1 changed to Based on the above output, Chennai Super Ki, Mumbai Indians, Lancashire are the top 3 teams at winning games.
+NOTE: Option FOOTNOTE2 changed to However when we look at the first two records, we can see there are abandoned matches and missing data which can cause some potential problems for further study..
+NOTE: Option FOOTNOTE3 changed to Before we do more advanced data analysis, we need to tackle the issues first by clearning the data, such as inspecting if there is any anomaly in the data.
+NOTE: PROC PRINT data=sort_winner
+
+NOTE: PROC PRINT completed: 5 observations printed, 3 variables
+NOTE: Option TITLE changed to Research Question: What is the winning odds of home against away?.
+NOTE: Option TITLE2 changed to Rationale: Does home team have better performance?.
+NOTE: Option FOOTNOTE1 changed to Based on the result, home teams are not at advantage winning against guest teams since they had fewer winning games.
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+NOTE: Option TITLE changed to Research Question: Research Question: Which team has the highest winning rate?.
+NOTE: Option TITLE2 changed to Rationale: Find out which team has the highest probability of winning..
+NOTE: Option FOOTNOTE1 changed to Based on the result, Peshawar Region has the highest winning rate..
+NOTE: Option FOOTNOTE2 changed to Winning rate equal to the number of won matches / total number of matches..
+NOTE: Option FOOTNOTE3 changed to Karachi Region Blues will have the second highest winning rate place, and Sialkot Stallions will be the third, and so on. The underlying problem is some of the high winning rate team only attended a few games, we might need do some deeper research for that..
+NOTE: PROC PRINT data=question3_1
+
+NOTE: PROC PRINT completed: 5 observations printed, 3 variables

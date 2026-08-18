@@ -1,0 +1,175 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA matches_raw
+
+NOTE: Processing inline DATALINES (20 lines)
+
+NOTE: Read 20 rows from DATALINES.
+NOTE: Wrote matches_raw (20 rows, 26 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=matches_raw
+
+NOTE: Read 20 rows from matches_raw.
+NOTE: Wrote _null_ (20 rows, 26 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA matches_analytic_file
+
+
+NOTE: Read 20 rows from matches_raw.
+NOTE: Wrote matches_analytic_file (20 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=matches_analytic_file
+
+NOTE: PROC PRINT completed: 5 observations printed, 5 variables
+NOTE: PROC FREQ
+NOTE: Output dataset sort_winner has 12 observations and 3 variables.
+NOTE: PROC FREQ statement used.
+NOTE: PROC SORT data=sort_winner
+
+NOTE: Read 12 rows from sort_winner.
+NOTE: Wrote sort_winner (12 rows, 3 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC FREQ
+NOTE: Output dataset sort_home has 14 observations and 3 variables.
+NOTE: PROC FREQ statement used.
+NOTE: PROC SORT data=sort_home
+
+NOTE: Read 14 rows from sort_home.
+NOTE: Wrote sort_home (14 rows, 3 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC FREQ
+NOTE: Output dataset sort_away has 16 observations and 3 variables.
+NOTE: PROC FREQ statement used.
+NOTE: PROC SORT data=sort_away
+
+NOTE: Read 16 rows from sort_away.
+NOTE: Wrote sort_away (16 rows, 3 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA matches_raw_q2
+
+
+NOTE: Read 20 rows from matches_raw.
+NOTE: Wrote matches_raw_q2 (20 rows, 28 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA new_sort_home
+
+
+NOTE: Read 14 rows from sort_home.
+NOTE: Wrote new_sort_home (14 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA new_sort_away
+
+
+NOTE: Read 16 rows from sort_away.
+NOTE: Wrote new_sort_away (16 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA new_sort_winner
+
+
+NOTE: Read 12 rows from sort_winner.
+NOTE: Wrote new_sort_winner (12 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: Table total_match created.
+NOTE: PROC SQL statement used.
+NOTE: DATA home_away
+
+
+NOTE: Read 14 rows from total_match.
+NOTE: Wrote home_away (14 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=home_away
+
+NOTE: Read 14 rows from home_away.
+NOTE: Wrote home_away (14 rows, 5 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC SQL 
+
+NOTE: Table match_info created.
+NOTE: PROC SQL statement used.
+NOTE: DATA question3
+
+
+NOTE: Read 12 rows from match_info.
+NOTE: Wrote question3 (12 rows, 9 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=question3
+
+NOTE: Read 12 rows from question3.
+NOTE: Wrote question3 (12 rows, 9 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA question3_1
+
+
+NOTE: Read 12 rows from question3.
+NOTE: Wrote question3_1 (12 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA question2
+
+
+NOTE: Read 20 rows from matches_analytic_file.
+NOTE: Wrote question2 (20 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC MEANS
+NOTE: Output dataset matches_analytic_file_temp has 13 observations and 5 variables.
+NOTE: PROC MEANS statement used.
+NOTE: PROC SORT data=matches_analytic_file_temp
+
+NOTE: Read 13 rows from matches_analytic_file_temp.
+NOTE: Wrote matches_analytic_file_temp (13 rows, 5 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC PRINT data=sort_winner
+
+NOTE: PROC PRINT completed: 12 observations printed, 3 variables
+NOTE: PROC PRINT data=question3_1
+
+NOTE: PROC PRINT completed: 12 observations printed, 3 variables
+NOTE: Option TITLE changed to Research Question: Who are the top twenty teams?.
+NOTE: Option TITLE2 changed to Rationale : This would help us to plan a tournament amongst them to find out the the winner. And also the 20 team statistics would help determine the strategy and statistics of playing the innings to achieve greater wins..
+NOTE: Option FOOTNOTE1 changed to This number will be used to help answer the following three research questions regarding the top twenty ..
+NOTE: PROC PRINT data=sort_winner
+
+NOTE: PROC PRINT completed: 12 observations printed, 3 variables
+NOTE: Option TITLE changed to Research Question: Who are the top twenty win by runs with the highest number of home win?.
+NOTE: Option TITLE2 changed to Rationale: A home win by runs is a good and respectable in cricket, there is a slightly higher chance of winning since the team has already has played a lot and has experience of the pitch, so more games at home increase the chance of winning the matches..
+NOTE: Option FOOTNOTE1 changed to The average win by runs for this dataset is 31.32071. While there are a couple outliers.The top twenty winners margin of win by runs numbers is definitely larger than any one. .
+NOTE: Option FOOTNOTE2 changed to This shows that if a team can be skilled enough to win by large margin of runs, iy=t has a great chance of being next champions of cricket  ..
+NOTE: PROC PRINT data=Matches_raw
+
+NOTE: PROC PRINT completed: 20 observations printed, 2 variables
+NOTE: Option TITLE changed to Research Question: Who are the top 20 team with the highest score innings1_wickets average?.
+NOTE: Option TITLE2 changed to Rationale: The average is generally considered the premier stat for hitters, so the batters with the highest averages should have highst innings1_wickets  ..
+NOTE: Option FOOTNOTE1 changed to  There is a good amount of teams with higest innings1_wickets under 1000 and highest innings1_wickets averages..
+NOTE: Option FOOTNOTE2 changed to  On the other hand, I think that these are outliers and do not represent the winner since all but one of the teams shown with innings1_wickets above 1000 are significantly above 1000..
+NOTE: Option FOOTNOTE3 changed to I would say that the teams shown with low innings1_wickets did not get many winners..
+NOTE: Option FOOTNOTE4 changed to Overall, I think there is a correlation between innings1_wickets average and win_by_runs, but it is not as strong as the relationship with home wins.
+NOTE: PROC PRINT data=Matches_raw
+
+NOTE: PROC PRINT completed: 20 observations printed, 2 variables
+NOTE: Option TITLE changed to Research Question: Who are the top 20 teams who win on away matches ?.
+NOTE: Option TITLE2 changed to Rationale: We can see how the teams perform outside home..
+NOTE: Option FOOTNOTE1 changed to Sorting by this statistic determines the statistic between win and away and what are the chances of a team winning on an away match..
+NOTE: Option FOOTNOTE2 changed to Very few teams among the top 20 by win far away from home, this is a proven statistic since teams do not get to play a many number of matches on away grounds..
+NOTE: PROC PRINT data=Matches_raw
+
+NOTE: PROC PRINT completed: 20 observations printed, 2 variables

@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_analysis_ag",
+  "source_file": "STAT6250-01_w18-team-3_project1_data_analysis_by_AG.sas",
+  "source_blob_sha": "fe8078daf05a7b718560a70e4a0f456ce7c6ac19",
+  "source_commit": "100e7250c09facd6c54f2f4e12c735d0482e9787",
+  "notes": "AG's four research-question sections: top-20 winners (PROC PRINT of sort_winner), top-20 by home win_by_runs, top-20 by innings1_wickets ordering, and top-20 away winners, each PROC PRINT using an ID column (match_ID) against Matches_raw. Exercises case-insensitive variable/dataset name resolution (Matches_raw vs matches_raw, match_ID vs match_id) as written by the author. The original %include of the data-prep file is replaced by inlining that file's mock-data-substituted logic (same substitution as t001_data_prep); AG's own analysis code is unmodified."
+}

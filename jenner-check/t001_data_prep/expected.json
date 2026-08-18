@@ -1,0 +1,15 @@
+{
+  "_captured_at": "2026-08-18T22:05:00Z",
+  "_captured_run_id": "r_56e0e20afe674b1b9577f614e968d303",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote matches_analytic_file (20 rows, 5 columns).",
+    "NOTE: Output dataset sort_winner has 12 observations and 3 variables.",
+    "NOTE: Table total_match created.",
+    "NOTE: Table match_info created.",
+    "NOTE: PROC PRINT completed: 12 observations printed, 3 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

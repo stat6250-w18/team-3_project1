@@ -1,0 +1,118 @@
+
+  Obs            home              away          winner  win_by_runs          innings1
+-----  --------------  ----------------  --------------  -----------  ----------------
+    1  Durham          Nottinghamshire   Durham                    0  Nottinghamshire
+    2  Hampshire       Sussex            Hampshire                 5  Hampshire
+    3  Somerset        Warwickshire      Warwickshire             19  Warwickshire
+    4  Surrey          Middlesex         Surrey                    0  Middlesex
+    5  Worcestershire  Northamptonshire  Worcestershire            0  Northamptonshire
+
+... 15 more observations (showing 5 of 20)
+
+  Obs           winner  COUNT   PERCENT
+-----  ---------------  -----  --------
+    1  Durham               4   20.0000
+    2  Surrey               3   15.0000
+    3  Gloucestershire      2   10.0000
+    4  Kent                 2   10.0000
+    5  Somerset             2   10.0000
+    6  Essex                1    5.0000
+    7  Hampshire            1    5.0000
+    8  Lancashire           1    5.0000
+    9  Middlesex            1    5.0000
+   10  Warwickshire         1    5.0000
+   11  Worcestershire       1    5.0000
+   12  Yorkshire            1    5.0000
+
+  Obs             team   percent  winning_rate
+-----  ---------------  --------  ------------
+    1  Durham            20.0000             1
+    2  Gloucestershire   10.0000             1
+    3  Kent              10.0000             1
+    4  Surrey            15.0000          0.75
+    5  Somerset          10.0000  0.6666666667
+    6  Essex              5.0000           0.5
+    7  Lancashire         5.0000           0.5
+    8  Warwickshire       5.0000           0.5
+    9  Yorkshire          5.0000           0.5
+   10  Middlesex          5.0000  0.3333333333
+   11  Worcestershire     5.0000  0.3333333333
+   12  Hampshire          5.0000          0.25
+
+                                 Research Question: Which teams have scored highest? ?
+             Rationale: This would help determine the ranking of teams in terms of strike rate in matches 
+
+
+  Obs                    match_details        winner         innings1  innings1_runs
+-----  -------------------------------  ------------  ---------------  -------------
+    1  North Group:Derbyshire v Durham  Durham        Durham                     190
+    2  Midlands Group:Somerset v Warks  Warwickshire  Warwickshire               188
+    3  South Group:Surrey v Essex       Surrey        Surrey                     182
+    4  Midlands Group:Warks v Somerset  Somerset      Warwickshire               177
+    5  North Group:Durham v Lancashire  Durham        Durham                     175
+    6  South Group:Kent v Middlesex     Kent          Kent                       172
+    7  South Group:Essex v Hampshire    Essex         Essex                      168
+    8  South Group:Middlesex v Surrey   Middlesex     Surrey                     160
+    9  North Group:Durham v Notts       Durham        Nottinghamshire            157
+   10  South Group:Surrey v Middlesex   Surrey        Middlesex                  155
+
+... 10 more observations (showing 10 of 20)
+
+
+Based on the output, most of the teams scoring such high runs have lost a very few wickets in the whole innings.
+Moreover, it is observed that they have played all the overs with none left to spare.
+In general, the margin of difference in the win is very large.
+                                 Research Question: Which teams have scored highest? ?
+             Rationale: This would help determine the ranking of teams in terms of strike rate in matches 
+
+
+  Obs                     match_details          winner        innings2  innings2_runs
+-----  --------------------------------  --------------  --------------  -------------
+    1  Midlands Group:Warks v Somerset   Somerset        Somerset                  199
+    2  Midlands Group:Somerset v Warks   Warwickshire    Somerset                  169
+    3  North Group:Durham v Lancashire   Durham          Lancashire                166
+    4  South Group:Middlesex v Surrey    Middlesex       Middlesex                 161
+    5  North Group:Durham v Notts        Durham          Durham                    160
+    6  North Group:Derbyshire v Durham   Durham          Derbyshire                160
+    7  South Group:Kent v Middlesex      Kent            Middlesex                 160
+    8  South Group:Surrey v Middlesex    Surrey          Surrey                    158
+    9  South Group:Essex v Hampshire     Essex           Hampshire                 153
+   10  Midlands Group:Worcs v Northants  Worcestershire  Worcestershire            151
+
+... 10 more observations (showing 10 of 20)
+
+
+Based on the output, most of the teams scoring such high runs have lost a very few wickets in the whole innings.
+Moreover, it is observed that they have played all the overs with none left to spare.
+In general, the margin of difference in the win is very large.
+               Research Question: What are win/lose statistics for teams batting in 1st and 2nd innings? 
+                 Rationale: This can help decide the win/loss rate of a team and decide their rankings.
+
+Count1
+------
+     7
+
+Based on the calculations, the team can decide whether to bowl/bat first depending on their track record and increase their chances of winning.
+The team can devise a strategy to defeat the opponent based on the choice of play.
+In addition, more analysis is needed into the players and their play statistics.
+               Research Question: What are win/lose statistics for teams batting in 1st and 2nd innings? 
+                 Rationale: This can help decide the win/loss rate of a team and decide their rankings.
+
+Count2
+------
+    13
+
+Based on the calculations, the team can decide whether to bowl/bat first depending on their track record and increase their chances of winning.
+The team can devise a strategy to defeat the opponent based on the choice of play.
+In addition, more analysis is needed into the players and their play statistics.
+                           Research Question: How many matches were improvised by D/L method?
+Rationale: Use optimal venues and dates to fix matches so as to avoid sudden changes in weather resulting in implementation of D/L method 
+
+count(*)  D_L_method
+--------  ----------
+      19  N
+       1  Y
+
+Based on the data,the team can change its strategy to meet the new target(runs and overs considered) by changing its lineup.
+However, this analysis does not yield complete inference of conditions on application of D/L method. 
+In addition, more analysis is needed into the players and their play statistics.

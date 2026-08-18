@@ -1,0 +1,12 @@
+{
+  "_captured_at": "2026-08-18T22:14:00Z",
+  "_captured_run_id": "r_52731074293948ae9dc93741017e9dfe",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Output dataset sort_winner has 12 observations and 3 variables.",
+    "NOTE: PROC PRINT completed: 20 observations printed, 2 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}
